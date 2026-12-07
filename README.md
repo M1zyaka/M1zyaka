@@ -1,4 +1,4 @@
-# Hi, I’m Ilya 👋
+# Hello, I’m M1zyaka 👋
 
 <!-- Edit this paragraph as your interests evolve. -->
 I work with Python and machine learning, with a focus on **data analysis** and **applied AI**. I’m interested in making models and agents useful in everyday data workflows.
