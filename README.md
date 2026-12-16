@@ -10,10 +10,22 @@ I work with Python and machine learning, with a focus on **data analysis** and *
   </picture>
 </a>
 
-## Featured project
+## Featured projects
 
-### TablePilot × EVRAZ
+### [TablePilot × EVRAZ](https://github.com/M1zyaka/tablepilot-evraz)
 
 A local-first AI workspace for exploring Excel and CSV files. Its agent answers questions about tabular data, generates charts, and shows the steps behind each result.
 
 `Python` · `FastAPI` · `Langflow` · `MCP` · `React`
+
+### [о! Поехали · Ostrovok Hackathon 2026](https://github.com/M1zyaka/ostrovok-hackathon-2026)
+
+Our team built a travel planner that turns a text or voice message into up to three trip options. I handled data parsing and built the **Telegram bot** and **Mini App** for comparing hotels, routes, and costs.
+
+`TypeScript` · `React` · `Telegram Bot API` · `Cloudflare Workers` · `D1`
+
+### [Small Team Task Management System · OOP coursework](https://github.com/M1zyaka/25946_Shabardin.I)
+
+I built a task board for small teams to track bugs, assign work, and spot overdue tasks. The desktop app and command-line interface share the same local file.
+
+`C++20` · `Qt 6` · `CMake` · `GoogleTest`
