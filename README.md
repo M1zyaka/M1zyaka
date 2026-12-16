@@ -14,13 +14,17 @@ I work with Python and machine learning, with a focus on **data analysis** and *
 
 ### [TablePilot × EVRAZ](https://github.com/M1zyaka/tablepilot-evraz)
 
-A local-first AI workspace for exploring Excel and CSV files. Its agent answers questions about tabular data, generates charts, and shows the steps behind each result.
+We built an AI agent that answers questions about Excel and CSV files. Ask which sites shipped less last month, and it calculates the change for each site, charts the results, and shows how it got the numbers.
+
+I helped develop the agent and designed how its **MCP tools** are configured to read spreadsheets, run SQL queries, and generate charts.
 
 `Python` · `FastAPI` · `Langflow` · `MCP` · `React`
 
 ### [о! Поехали · Ostrovok Hackathon 2026](https://github.com/M1zyaka/ostrovok-hackathon-2026)
 
-Our team built a travel planner that turns a text or voice message into up to three trip options. I handled data parsing and built the **Telegram bot** and **Mini App** for comparing hotels, routes, and costs.
+We built an AI travel assistant that turns a text or voice message into a trip plan. It asks follow-up questions, compares options against a budget, and revises the itinerary when plans change.
+
+My main contribution was bringing the assistant to Telegram. I built the **Telegram bot** and **Mini App** so travelers can refine a trip in chat and compare options side by side. I also worked on parsing travel data.
 
 `TypeScript` · `React` · `Telegram Bot API` · `Cloudflare Workers` · `D1`
 
